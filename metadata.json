@@ -1,0 +1,6 @@
+{
+  "name": "Mathematics Limit Visualizer",
+  "description": "An interactive, responsive full-stack limit visualizer supporting Bengali and English with step-by-step explanations, high-quality dynamic graphs, and custom calculations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
